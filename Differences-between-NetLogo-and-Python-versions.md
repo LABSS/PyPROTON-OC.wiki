@@ -10,4 +10,4 @@ During the make-baby procedure a fertility rate is calculated for each woman dep
 Too many facilitators are added in the netlogo version when searching for accomplices. Fixed in the Python version. For more information and how to reproduce the error: https://github.com/LABSS/PROTON-OC/issues/209
 
 ## 4. in netlogo agents reach a higher level of education
-During setup, in the init-students procedure, student enrolment at school does not take the max-education-level parameter into account. Solved in Python. For more information and how to reproduce the error: https://github.com/LABSS/PROTON-OC/issues/181
+During setup, in the init-students procedure, student enrolment at school does not take the max-education-level parameter into account. Solved in Python. For more information and how to reproduce the error: https://github.com/LABSS/PROTON-OC/issues/181 and https://github.com/LABSS/PROTON-OC/issues/201
