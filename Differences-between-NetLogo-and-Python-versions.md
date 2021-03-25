@@ -11,3 +11,6 @@ Too many facilitators are added in the netlogo version when searching for accomp
 
 ## 4. in netlogo agents reach a higher level of education
 During setup, in the init-students procedure, student enrolment at school does not take the max-education-level parameter into account. Solved in Python. For more information and how to reproduce the error: https://github.com/LABSS/PROTON-OC/issues/181 and https://github.com/LABSS/PROTON-OC/issues/201
+
+## 5. father removal is partial
+When we remove fathers, we cut only the offspring links. That means we keep other links, of which household is most important; and since household links are included in person links, that father can potentially still commit crimes with that offspring. For more information and how to reproduce the error: https://github.com/LABSS/PROTON-OC/issues/197
