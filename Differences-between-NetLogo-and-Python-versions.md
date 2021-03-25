@@ -1,4 +1,4 @@
-## 1. setup siblings
+## 1. too many siblings
 
 The fundamental part of the standard setup of the model is the household creation (`ProtonOC.setup_households()`). Households consisting of one or two parents and one or several children. At this point, however, we only have groups of agents who do not have any kind of connection between them except for the household. The standard setup_siblings procedure takes parents within households and creates sibling type links by creating a network of relatives outside the household. In both the Netlogo code and the Python code, the agents eligible for this operation are selected and merged recursively. But the Netlogo code contains a bug, the agents that are merged with each other do not leave the pool and continue to be added to other siblings creating an exaggerated number of siblings. In Python this procedure has been fixed by removing from the pool the agents who have already received their siblings. For more information on how to reproduce the error: https://github.com/LABSS/PROTON-OC/issues/194
 
